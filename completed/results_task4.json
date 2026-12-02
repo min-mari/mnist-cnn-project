@@ -1,0 +1,386 @@
+[
+  {
+    "model_name": "CNN_blocks=1_feature_maps=5_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 5,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.953000009059906
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=5_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 5,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9641000032424927
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=5_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 5,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9628000259399414
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=10_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 10,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.95660001039505
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=10_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 10,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9606000185012817
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=10_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 10,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9648000001907349
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=20_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 20,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9606999754905701
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=20_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 20,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9623000025749207
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=20_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 20,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9692999720573425
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=40_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 40,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.957099974155426
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=40_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 40,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9648000001907349
+  },
+  {
+    "model_name": "CNN_blocks=1_feature_maps=40_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 1,
+    "filters": 40,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9656999707221985
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=5_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 5,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.972100019454956
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=5_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 5,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9745000004768372
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=5_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 5,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9739999771118164
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=10_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 10,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9735000133514404
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=10_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 10,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9789999723434448
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=10_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 10,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.979200005531311
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=20_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 20,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9797000288963318
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=20_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 20,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9763000011444092
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=20_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 20,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9783999919891357
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=40_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 40,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9803000092506409
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=40_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 40,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9775999784469604
+  },
+  {
+    "model_name": "CNN_blocks=2_feature_maps=40_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 2,
+    "filters": 40,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9769999980926514
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=5_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 5,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9750999808311462
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=5_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 5,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9733999967575073
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=5_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 5,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.974399983882904
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=10_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 10,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9803000092506409
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=10_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 10,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9771999716758728
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=10_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 10,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9787999987602234
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=20_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 20,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.980400025844574
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=20_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 20,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9811000227928162
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=20_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 20,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9812999963760376
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=40_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 40,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9842000007629395
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=40_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 40,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9833999872207642
+  },
+  {
+    "model_name": "CNN_blocks=3_feature_maps=40_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 3,
+    "filters": 40,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9824000000953674
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=5_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 5,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9789000153541565
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=5_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 5,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.973800003528595
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=5_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 5,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9702000021934509
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=10_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 10,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9801999926567078
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=10_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 10,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9775000214576721
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=10_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 10,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9828000068664551
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=20_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 20,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9818000197410583
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=20_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 20,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9833999872207642
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=20_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 20,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9753999710083008
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=40_n_dense=50_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 40,
+    "n_dense": 50,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9832000136375427
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=40_n_dense=100_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 40,
+    "n_dense": 100,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9851999878883362
+  },
+  {
+    "model_name": "CNN_blocks=4_feature_maps=40_n_dense=200_lr=0.01_opt=sgd_sched=const_momentum=0.0_cnn_dropout=0.0_dense_dropout=0.0_task4",
+    "n_blocks": 4,
+    "filters": 40,
+    "n_dense": 200,
+    "learning_rate": 0.01,
+    "test_accuracy": 0.9854000210762024
+  }
+]

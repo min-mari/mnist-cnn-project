@@ -1,0 +1,5 @@
+{
+  "model_name": "CNN_blocks=3_feature_maps=10_n_dense=50_lr=0.2_opt=sgd_sched=exp_momentum=0.6_cnn_dropout=0.0_dense_dropout=0.5_final",
+  "test_accuracy": 0.9921,
+  "epochs": 15
+}
