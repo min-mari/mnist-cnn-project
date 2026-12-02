@@ -147,16 +147,6 @@ Zusätzlich zeigt das Notebook die Filter der ersten Convolution-Schicht und aus
 - Ergebnisse können auf anderer Hardware oder mit anderen Softwareversionen trotz gesetzter Seeds abweichen.
 - Das Notebook wurde über Python ausgeführt; die gespeicherte Modelldatei und zentrale Ausgaben wurden überprüft. Die Einrichtung auf den Geräten der Teammitglieder muss separat erfolgen.
 
-## Zusammenarbeit auf GitHub
-
-Den Inhalt des vorbereiteten Upload-Ordners ins Team-Repository übernehmen, sodass diese README im Repository-Hauptverzeichnis liegt. Die Ordner `completed/` und `figures/` zusammen mit dem Notebook erhalten, da relative Pfade darauf verweisen.
-
-Im Browser: Repository öffnen → **Add file → Upload files** → Dateien und Ordner hineinziehen → Änderung beschreiben → auf einem neuen Branch speichern und einen Pull Request erstellen. Ein Beispiel für eine Commit-Nachricht ist `Add completed MNIST experiments and task documentation`.
-
-Offizielle Anleitung: [Dateien zu einem GitHub-Repository hinzufügen](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
-
-Nicht hochladen: `.venv/`, lokale Datensatz-Caches, temporäre Dateien und private Zugangsdaten. Die mitgelieferte `.gitignore` schließt typische lokale Dateien aus. Vor Änderungen im Team am besten einen eigenen Branch verwenden; fertige Ergebnisse nicht unnötig durch erneutes Training überschreiben.
-
 ## Referenzen
 
 - [Keras MNIST-Datensatz](https://keras.io/api/datasets/mnist/)
