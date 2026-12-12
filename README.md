@@ -14,12 +14,15 @@ Dieses Projekt untersucht, wie Architektur, Lernrate, Lernraten-Absenkung, Momen
 | `completed/best_model.keras` | Gespeichertes finales Modell |
 | `completed/final_model_info.json` | Name und Ergebnis des finalen Modells |
 | `completed/verification.json` | Ergebnis der separaten Prüfung nach erneutem Laden |
-| `figures/` | Konfusionsmatrix, Bericht und ausgewählte Visualisierungen |
+| `figures/` | Trainingsdiagramme, Konfusionsmatrix, Bericht und Visualisierungen |
+| `data/mnist.npz` | MNIST-Bilder und Labels zum lokalen Laden ohne Download |
 | `requirements.txt` | Direkt verwendete Python-Pakete mit Versionsnummern |
 
 ## Notebook öffnen und Umgebung einrichten
 
-Zum Lesen reichen die gespeicherten Notebook-Ausgaben; dafür muss kein Training gestartet werden.
+Zum Lesen reichen die gespeicherten Notebook-Ausgaben; dafür muss kein Training gestartet werden. Alle 77 gespeicherten Abbildungen sind direkt im Notebook eingebettet.
+
+Das gesamte Repository über **Code → Download ZIP** herunterladen und vollständig entpacken. In VS Code den entpackten Hauptordner öffnen. Die Unterordner `completed/`, `data/` und `figures/` zusammen behalten. Für das Ausführen genügt die Notebook-Datei allein nicht, da sie gespeicherte Versuchsergebnisse und weitere Dateien verwendet.
 
 Für die Ausführung wurde Python **3.13.5 auf einem Mac mit Apple Silicon** verwendet. TensorFlow lief auf der CPU. Die angegebenen Paketversionen dokumentieren diese Umgebung; andere Betriebssysteme oder Hardware wurden nicht geprüft.
 
@@ -31,6 +34,14 @@ python3.13 -m venv .venv
 ```
 
 Unter Windows heißen die entsprechenden Aufrufe beispielsweise `py -3.13 -m venv .venv` und `.venv\Scripts\python -m pip install -r requirements.txt`.
+
+Alternativ kann die Browser-Oberfläche von Jupyter Notebook mit dem Paket `notebook==7.6.3` aus `requirements.txt` gestartet werden:
+
+```bash
+.venv/bin/python -m notebook
+```
+
+Unter Windows: `.venv\Scripts\python -m notebook`. In der geöffneten Oberfläche `completed/mnist-completed.ipynb` auswählen. Zum Lesen der gespeicherten Ausgaben keine Zellen starten. Die Versionsliste enthält die Trainingspakete der ursprünglichen Umgebung und zusätzlich das Notebook-Paket; eine Neuinstallation auf jedem Betriebssystem wurde nicht geprüft.
 
 In VS Code die Erweiterungen **Python** und **Jupyter** verwenden, `completed/mnist-completed.ipynb` öffnen und oben rechts die lokale `.venv` als Kernel auswählen. Zellen mit **Shift + Enter** der Reihe nach ausführen.
 
@@ -46,7 +57,7 @@ In VS Code die Erweiterungen **Python** und **Jupyter** verwenden, `completed/mn
 
 ## Daten und Versuchsaufbau
 
-MNIST enthält 60.000 Trainingsbilder und 10.000 Testbilder mit jeweils 28 × 28 Graustufenpixeln. Die ganzzahligen Labels geben die tatsächliche Ziffer an. Keras lädt den Datensatz bei Bedarf herunter und speichert ihn normalerweise unter `~/.keras/datasets/mnist.npz`. Die Bilder sind in Arrays gespeichert, nicht als 70.000 einzelne Bilddateien. Der Datensatz und die lokale Python-Umgebung werden nicht mit ins Repository aufgenommen.
+MNIST enthält 60.000 Trainingsbilder und 10.000 Testbilder mit jeweils 28 × 28 Graustufenpixeln. Die ganzzahligen Labels geben die tatsächliche Ziffer an. Der Datensatz ist unter `data/mnist.npz` im Repository enthalten. Das korrigierte Notebook lädt zuerst diese Datei und benötigt dafür keinen Download. Falls sie fehlt, prüft es den Keras-Cache des jeweiligen Benutzers unter `~/.keras/datasets/mnist.npz`; erst wenn auch dort keine Datei liegt, versucht Keras den Download. Die Bilder sind in Arrays gespeichert, nicht als 70.000 einzelne Bilddateien. Die Python-Umgebung `.venv` wird auf jedem Gerät separat eingerichtet und nicht ins Repository aufgenommen. Für die erstmalige Installation der Python-Pakete wird normalerweise Internet benötigt.
 
 `validation_split=0.1` reserviert 6.000 der 60.000 Trainingsbilder für die Validierung. Die Gewichte lernen aus den übrigen 54.000 Bildern. Die 10.000 Testbilder werden nicht für Gewichts-Updates verwendet.
 
